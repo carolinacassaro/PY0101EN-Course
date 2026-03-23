@@ -86,5 +86,7 @@ print(inventory)
 
 test = {"key1": 1, "ke2": "2", "key3": (3, "tuple")}
 
-print(list(test.keys()))
+# How to transform into a list
 
+print(list(test.keys()))
+print(list(test.values()))
